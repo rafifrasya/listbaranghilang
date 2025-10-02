@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lost & Found</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Lost & Found</h1>
+    <p>Lapor barang hilang atau temuan di sekolah</p>
+  </header>
+
+  <div class="container">
+    <h2>Form Laporan</h2>
+    <form id="lostFoundForm">
+      <input type="text" id="nama-barang" placeholder="Nama Barang" required>
+      <input type="text" id="lokasi" placeholder="Lokasi ditemukan/kehilangan" required>
+      <input type="text" id="kontak" placeholder="Kontak (WA/Email)" required>
+      <textarea id="deskripsi" placeholder="Deskripsi singkat..." rows="3"></textarea>
+      <button type="submit">Kirim Laporan</button>
+    </form>
+
+    <h2>Daftar Barang Hilang/Temuan</h2>
+    <div id="daftar-barang"></div>
+  </div>
+
+  <!-- Modal Konfirmasi -->
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <h3 id="modal-title">Konfirmasi</h3>
+      <p id="modal-message">Apakah Anda yakin ingin menghapus?</p>
+      <div class="modal-buttons">
+        <button id="btn-batal" class="btn-secondary">Batal</button>
+        <button id="btn-hapus" class="btn-danger">Ya, Hapus</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
